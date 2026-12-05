@@ -1,0 +1,1234 @@
+# Copyright (C) 2026 POYA.IT – better place for your data
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: FrankWall 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/frankwall\n"
+"POT-Creation-Date: 2026-11-30 14:40+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-11-30 14:40+0000\n"
+"Last-Translator: POYA.IT\n"
+"Language-Team: Italian\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: frankwall\n"
+
+msgid "Invalid or reserved login slug. Previous value restored."
+msgstr ""
+
+msgid "Your current country (%s) was automatically added to prevent self-lockout."
+msgstr ""
+
+msgid "Local Network"
+msgstr ""
+
+msgid "Private Network"
+msgstr ""
+
+msgid "Spider Trap / Canary Decoy"
+msgstr ""
+
+msgid "Brute-Force / Rate Limit"
+msgstr ""
+
+msgid "UEBA Perceptron High Risk"
+msgstr ""
+
+msgid "Scanner / Hostile User-Agent"
+msgstr ""
+
+msgid "URL Probing / SQLi"
+msgstr ""
+
+msgid "XML-RPC Blocked"
+msgstr ""
+
+msgid "Login Honeypot Bot"
+msgstr ""
+
+msgid "GeoIP Out-of-Perimeter"
+msgstr ""
+
+msgid "User Enumeration"
+msgstr ""
+
+msgid "2FA / TOTP Rejected"
+msgstr ""
+
+msgid "Anomalous HTTP Methods"
+msgstr ""
+
+msgid "Double-Extension Upload"
+msgstr ""
+
+msgid "FrankWall — Operational Security Report"
+msgstr ""
+
+msgid "Site:"
+msgstr ""
+
+msgid "Event:"
+msgstr ""
+
+msgid "Details:"
+msgstr ""
+
+msgid "Source IP:"
+msgstr ""
+
+msgid "Note: Alerts for this category are muted for the next 30 minutes (anti-flood protection)."
+msgstr ""
+
+msgid "FrankWall — Weekly Security Digest"
+msgstr ""
+
+msgid "Weekly Executive Security Report"
+msgstr ""
+
+msgid "Operational Security Incident Flash"
+msgstr ""
+
+msgid "Reporting Period (UTC)"
+msgstr ""
+
+msgid "Threats Neutralized (7d)"
+msgstr ""
+
+msgid "Unique Hostile IPs"
+msgstr ""
+
+msgid "Primary Attack Vector"
+msgstr ""
+
+msgid "Core Integrity (FIM)"
+msgstr ""
+
+msgid "VERIFIED CLEAN"
+msgstr ""
+
+msgid "ANOMALY DETECTED"
+msgstr ""
+
+msgid "NOT SCANNED YET"
+msgstr ""
+
+msgid "None (Quiet)"
+msgstr ""
+
+msgid "7-Day Neutralized Threats Trend"
+msgstr ""
+
+msgid "Attack Vector Distribution (Last 7 Days)"
+msgstr ""
+
+msgid "Top Most Active Source IPs"
+msgstr ""
+
+msgid "Events"
+msgstr ""
+
+msgid "Share"
+msgstr ""
+
+msgid "No attacks recorded in the last 7 days — perimeter remained quiet."
+msgstr ""
+
+msgid "No hostile IPs recorded in the reporting window."
+msgstr ""
+
+msgid "Last Core Integrity Scan:"
+msgstr ""
+
+msgid "Open FrankWall Security Console"
+msgstr ""
+
+msgid "Inspect Full Engagement Logs"
+msgstr ""
+
+msgid "Protected by FrankWall — Engineered by POYA.IT (better place for your data)"
+msgstr ""
+
+msgid "Protected by FrankWall"
+msgstr ""
+
+msgid "Send Test Report Now"
+msgstr ""
+
+msgid "Test executive security digest sent to configured administrators."
+msgstr ""
+
+msgid "Unable to send test digest. Verify the alert email address or server mail configuration."
+msgstr ""
+
+msgid "Access denied."
+msgstr ""
+
+msgid "Your IP address is temporarily quarantined by FrankWall."
+msgstr ""
+
+msgid "Spider Trap Triggered"
+msgstr ""
+
+msgid "Trap triggered."
+msgstr ""
+
+msgid "Canary Endpoint Intercepted"
+msgstr ""
+
+msgid "HTTP method not allowed."
+msgstr ""
+
+msgid "XML-RPC is disabled on this server."
+msgstr ""
+
+msgid "Request intercepted and blocked by FrankWall."
+msgstr ""
+
+msgid "Unrecognized browser."
+msgstr ""
+
+msgid "Automated access not allowed."
+msgstr ""
+
+msgid "Geographic region outside authorized perimeter."
+msgstr ""
+
+msgid "Invalid path."
+msgstr ""
+
+msgid "FrankWall blocked upload: executable double file extension detected."
+msgstr ""
+
+msgid "Page not found."
+msgstr ""
+
+msgid "Access denied:"
+msgstr ""
+
+msgid "Invalid credentials or security code."
+msgstr ""
+
+msgid "Do not fill this field"
+msgstr ""
+
+msgid "FrankWall: automated activity detected. Access rejected."
+msgstr ""
+
+msgid "FrankWall: too many failed attempts. Please try again in %d minutes."
+msgstr ""
+
+msgid "Administrator Login from New IP"
+msgstr ""
+
+msgid "Administrator \"%s\" logged in from an IP address not yet seen."
+msgstr ""
+
+msgid "Session terminated due to inactivity. Please log in again."
+msgstr ""
+
+msgid "Authenticator Code"
+msgstr ""
+
+msgid "(if enabled)"
+msgstr ""
+
+msgid "6 digits"
+msgstr ""
+
+msgid "Failed 2FA Verification Attempt"
+msgstr ""
+
+msgid "Valid password entered for \"%s\", but TOTP verification failed."
+msgstr ""
+
+msgid "Missing or invalid Authenticator code."
+msgstr ""
+
+msgid "Invalid 6-digit Authenticator code. Please try again."
+msgstr ""
+
+msgid "Sudo Mode Verification"
+msgstr ""
+
+msgid "For your protection against session hijacking, please re-confirm your 6-digit Authenticator code before accessing this sensitive administrative area (valid for 15 minutes)."
+msgstr ""
+
+msgid "Verify & Continue"
+msgstr ""
+
+msgid "FrankWall — Sudo Mode Verification"
+msgstr ""
+
+msgid "FrankWall — Two-Factor Authentication (TOTP)"
+msgstr ""
+
+msgid "2FA Status"
+msgstr ""
+
+msgid "ACTIVE & PROTECTED"
+msgstr ""
+
+msgid "Disable two-factor authentication and regenerate a new secret key on save."
+msgstr ""
+
+msgid "INACTIVE"
+msgstr ""
+
+msgid "Scan the QR code with your Authenticator app (or tap the QR / button below on mobile), then enter the 6-digit code to confirm."
+msgstr ""
+
+msgid "Authenticator Setup"
+msgstr ""
+
+msgid "Open directly in Authenticator App"
+msgstr ""
+
+msgid "Open in Authenticator App (Mobile)"
+msgstr ""
+
+msgid "Manual key (Base32):"
+msgstr ""
+
+msgid "Verification code (6 digits):"
+msgstr ""
+
+msgid "Invalid TOTP verification code. Please check your device clock and try again."
+msgstr ""
+
+msgid "Two-factor authentication is mandatory for administrators."
+msgstr ""
+
+msgid "Configure it now in your profile"
+msgstr ""
+
+msgid "Malformed SameSite=Strict session canary"
+msgstr ""
+
+msgid "Missing or forged SameSite=Strict session canary"
+msgstr ""
+
+msgid "Mid-session Client Hints platform shift"
+msgstr ""
+
+msgid "Strict Subnet Lock violation (/24 or /48 shift)"
+msgstr ""
+
+msgid "Session fingerprint mismatch."
+msgstr ""
+
+msgid "Session fingerprint mismatch. Please log in again."
+msgstr ""
+
+msgid "Unusual day of week"
+msgstr ""
+
+msgid "Unusual hour of day"
+msgstr ""
+
+msgid "Recent failed logins"
+msgstr ""
+
+msgid "Large geographic distance"
+msgstr ""
+
+msgid "Travel speed (Impossible Travel)"
+msgstr ""
+
+msgid "ISP / ASN change"
+msgstr ""
+
+msgid "New IP address"
+msgstr ""
+
+msgid "Browser / OS change"
+msgstr ""
+
+msgid "Unseen screen resolution"
+msgstr ""
+
+msgid "Timezone mismatch (Browser vs GeoIP)"
+msgstr ""
+
+msgid "Bot-like navigation speed"
+msgstr ""
+
+msgid "Direct access to sensitive page"
+msgstr ""
+
+msgid "Anomalous form completion time"
+msgstr ""
+
+msgid "Multi-signal device & network shift"
+msgstr ""
+
+msgid "Automated credential stuffing pattern"
+msgstr ""
+
+msgid "Suspicious Login Blocked by Perceptron (%d%%)"
+msgstr ""
+
+msgid "Login blocked due to behavioral anomaly (Risk index: %d%%)."
+msgstr ""
+
+msgid "Mid-session Browser/OS hijack"
+msgstr ""
+
+msgid "Mid-session Country shift"
+msgstr ""
+
+msgid "Mid-session ISP/ASN shift"
+msgstr ""
+
+msgid "Session Hijacking Terminated"
+msgstr ""
+
+msgid "Direct access to"
+msgstr ""
+
+msgid "Active session"
+msgstr ""
+
+msgid "Unable to reach api.wordpress.org to fetch official checksums."
+msgstr ""
+
+msgid "Invalid checksum format returned by WordPress.org."
+msgstr ""
+
+msgid "Executable PHP file inside uploads directory"
+msgstr ""
+
+msgid "Core & Content File Integrity Anomaly Detected"
+msgstr ""
+
+msgid "Unauthorized Administrator Account Neutralized"
+msgstr ""
+
+msgid "Unauthorized Privilege Escalation Neutralized"
+msgstr ""
+
+msgid "Date / Time (UTC)"
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
+msgid "IP Address"
+msgstr ""
+
+msgid "Origin / WGS84"
+msgstr ""
+
+msgid "Detected Detail"
+msgstr ""
+
+msgid "Quick Action"
+msgstr ""
+
+msgid "Ban selected IPs for 24h"
+msgstr ""
+
+msgid "%s ago"
+msgstr ""
+
+msgid "Local / Immune"
+msgstr ""
+
+msgid "Ban 24h"
+msgstr ""
+
+msgid "Spider Trap / Canary"
+msgstr ""
+
+msgid "UEBA High Risk"
+msgstr ""
+
+msgid "Scanner / User-Agent"
+msgstr ""
+
+msgid "All categories"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
+msgid "Rules of Engagement"
+msgstr ""
+
+msgid "Investigations & Suspects"
+msgstr ""
+
+msgid "Telemetry"
+msgstr ""
+
+msgid "Core Integrity"
+msgstr ""
+
+msgid "Engagement Logs"
+msgstr ""
+
+msgid "Threat Matrix"
+msgstr ""
+
+msgid "Help & Guide"
+msgstr ""
+
+msgid "FrankWall — Rules of Engagement"
+msgstr ""
+
+msgid "Telemetry & WGS84 Radar"
+msgstr ""
+
+msgid "Telemetry & Radar"
+msgstr ""
+
+msgid "Core File Integrity Monitor"
+msgstr ""
+
+msgid "Threat & Countermeasure Matrix"
+msgstr ""
+
+msgid "Help, User Guide & Consulting"
+msgstr ""
+
+msgid "1. Perimeter & Decoys"
+msgstr ""
+
+msgid "2. Core & Surface"
+msgstr ""
+
+msgid "3. Auth, 2FA & UEBA"
+msgstr ""
+
+msgid "4. GeoIP, Alerts & Backup"
+msgstr ""
+
+msgid "Camouflage & Active Decoys (CMS Cloaking & Traps)"
+msgstr ""
+
+msgid "Perimeter Shield (Network, HTTP, User-Agent, Queries)"
+msgstr ""
+
+msgid "Core Hardening & Attack Surface Reduction"
+msgstr ""
+
+msgid "Two-Factor Authentication (TOTP / Authenticator)"
+msgstr ""
+
+msgid "Behavioral Analytics & Per-User Perceptron (UEBA)"
+msgstr ""
+
+msgid "Access Control, Honeypot & Session Timeout"
+msgstr ""
+
+msgid "Automated Retaliation (Rate Limiting & CIDR Safelist)"
+msgstr ""
+
+msgid "External Services Opt-In & Geographic Perimeter (GeoIP WGS84)"
+msgstr ""
+
+msgid "Anti-Flood Email Alerts & Weekly Digest"
+msgstr ""
+
+msgid "Cloak wp-content & wp-includes paths"
+msgstr ""
+
+msgid "Rewrites public HTML paths wp-content/themes, plugins, uploads, and wp-includes into /assets/templates, /assets/modules, /media, and /core."
+msgstr ""
+
+msgid "Strip WordPress DOM & HTTP footprints"
+msgstr ""
+
+msgid "Removes wp-json Link header, RSD, WLW, WP emoji scripts, and renames id=\"wp-*\" attributes to id=\"app-*\"."
+msgstr ""
+
+msgid "Decoy Stack Fingerprint (ASP.NET / Drupal)"
+msgstr ""
+
+msgid "Sends decoy HTTP headers (X-Powered-By: ASP.NET, X-Generator: Drupal 10) and ASP.NET_SessionId cookie to mislead automated scanners."
+msgstr ""
+
+msgid "Canary Honey-Paths (Scanner Bait Routes)"
+msgstr ""
+
+msgid "Immediately quarantines any client requesting /.env, /backup.zip, /db_backup.sql, /phpmyadmin, or /wp-config.php.bak."
+msgstr ""
+
+msgid "robots.txt Spider Trap + Hidden DOM Link"
+msgstr ""
+
+msgid "Adds Disallow: /trap-door-sys/ to robots.txt and places an invisible footer link: instantly bans crawlers that ignore robots.txt."
+msgstr ""
+
+msgid "Response to perimeter intruders"
+msgstr ""
+
+msgid "Block anomalous HTTP methods"
+msgstr ""
+
+msgid "Rejects TRACE, TRACK, DEBUG, and non-standard HTTP verbs to prevent Cross-Site Tracing."
+msgstr ""
+
+msgid "Hostile User-Agent filter"
+msgstr ""
+
+msgid "Blocks known scanners (WPScan, SQLMap, Nikto, Masscan) and CLI clients (curl, python, wget) on login routes."
+msgstr ""
+
+msgid "Query String & Probing Shield"
+msgstr ""
+
+msgid "Neutralizes Path Traversal (../), URL SQL injection payloads, and Null Byte probing."
+msgstr ""
+
+msgid "Disable XML-RPC"
+msgstr ""
+
+msgid "Blocks xmlrpc.php and removes X-Pingback headers without affecting Gutenberg or REST API."
+msgstr ""
+
+msgid "Send HTTP Security Headers"
+msgstr ""
+
+msgid "Applies Content-Security-Policy (frame-ancestors), X-Frame-Options, X-Content-Type-Options, Referrer-Policy, and Permissions-Policy."
+msgstr ""
+
+msgid "Obscure WordPress version"
+msgstr ""
+
+msgid "Strips generator meta tags, RSS version, ?ver= query strings, and blocks readme.html / license.txt."
+msgstr ""
+
+msgid "Block PHP execution in /uploads/"
+msgstr ""
+
+msgid "Writes .htaccess rules inside wp-content/uploads to prevent web shell execution."
+msgstr ""
+
+msgid "Block double-extension uploads"
+msgstr ""
+
+msgid "Rejects disguised file uploads such as image.php.jpg or document.phtml.png."
+msgstr ""
+
+msgid "Disable Dashboard File Editor"
+msgstr ""
+
+msgid "Enforces DISALLOW_FILE_EDIT to block theme/plugin PHP editing from wp-admin."
+msgstr ""
+
+msgid "Disable all comments"
+msgstr ""
+
+msgid "Removes comment forms, admin menus, and /wp/v2/comments REST endpoints."
+msgstr ""
+
+msgid "Block user enumeration"
+msgstr ""
+
+msgid "Blocks ?author=N scans, unauthenticated /wp/v2/users REST endpoints, and oEmbed author disclosure."
+msgstr ""
+
+msgid "Lock default user role & privilege escalation"
+msgstr ""
+
+msgid "Prevents silent privilege escalation exploits from changing default_role, enabling public registration, or creating/promoting rogue administrators."
+msgstr ""
+
+msgid "Enable Authenticator App (TOTP)"
+msgstr ""
+
+msgid "Allows users to pair a TOTP app (RFC 6238) from their Profile (via QR or mobile deep-link) and adds the 6-digit code field at login."
+msgstr ""
+
+msgid "Require 2FA for Administrators"
+msgstr ""
+
+msgid "Displays a persistent high-priority notice until every administrator enables TOTP on their account."
+msgstr ""
+
+msgid "Sudo Mode (2FA Step-Up for Sensitive Admin Areas)"
+msgstr ""
+
+msgid "Requires re-confirming the 6-digit Authenticator code every 15 minutes before accessing user creation, plugin/theme editors, general settings, or FrankWall rules."
+msgstr ""
+
+msgid "Enable Per-User Adaptive Perceptron (15 features)"
+msgstr ""
+
+msgid "Scores every login and session (Impossible Travel, ASN/ISP, timezone, screen size, form timing, multi-signal device shifts, and mid-session hijacking) and populates Investigations & Suspects."
+msgstr ""
+
+msgid "Automatic block threshold (%)"
+msgstr ""
+
+msgid "Risk score percentage above which login is blocked even with a valid password (recommended: 80%)."
+msgstr ""
+
+msgid "Generic login error messages"
+msgstr ""
+
+msgid "Never reveals whether a username exists or only the password was wrong."
+msgstr ""
+
+msgid "Login Form Honeypot Trap"
+msgstr ""
+
+msgid "Invisible bait field in the login form to catch automated credential-stuffing bots immediately."
+msgstr ""
+
+msgid "Custom Login URL Slug"
+msgstr ""
+
+msgid "Hides /wp-login.php behind a secret slug and blocks direct standard login requests."
+msgstr ""
+
+msgid "Secret login slug"
+msgstr ""
+
+msgid "Idle Session Logout"
+msgstr ""
+
+msgid "Automatically logs out authenticated sessions after prolonged inactivity."
+msgstr ""
+
+msgid "Inactivity threshold (minutes)"
+msgstr ""
+
+msgid "Minutes of inactivity before automatic logout."
+msgstr ""
+
+msgid "Strict Session Subnet Lock (/24 IPv4 / /48 IPv6)"
+msgstr ""
+
+msgid "Immediately terminates active sessions if the network subnet (/24 or /48) changes mid-session (recommended for fixed office/VPN connections)."
+msgstr ""
+
+msgid "Enable Rate Limiting"
+msgstr ""
+
+msgid "Temporarily quarantines IPs and usernames after repeated failed login attempts."
+msgstr ""
+
+msgid "Max allowed attempts"
+msgstr ""
+
+msgid "Consecutive failures tolerated before lockout."
+msgstr ""
+
+msgid "Lockout duration (minutes)"
+msgstr ""
+
+msgid "Quarantine duration in minutes before retrying."
+msgstr ""
+
+msgid "Safelist — Whitelisted IPs / CIDR"
+msgstr ""
+
+msgid "Enable External GeoIP & OpenStreetMap Tiles (Opt-In)"
+msgstr ""
+
+msgid "Explicit consent: allows resolving public IP addresses via ipwho.is (24h local cache) and loading OpenStreetMap tiles in admin maps. Disabled by default."
+msgstr ""
+
+msgid "Enable GeoIP Login Filter"
+msgstr ""
+
+msgid "Restricts login and wp-admin access to authorized countries only (requires External GeoIP opt-in above)."
+msgstr ""
+
+msgid "Authorized countries (ISO codes)"
+msgstr ""
+
+msgid "Instant anti-flood email alerts"
+msgstr ""
+
+msgid "Sends an alert on new admin IP login, decoy trap trigger, 2FA failure, high UEBA risk, or FIM anomaly (max 1 every 30 min per type)."
+msgstr ""
+
+msgid "Automated weekly digest to administrators"
+msgstr ""
+
+msgid "Sends a weekly summary of neutralized threats (last 7 days) via WP-Cron to site administrators."
+msgstr ""
+
+msgid "Primary alert email address"
+msgstr ""
+
+msgid "Loopback Redirect (302 -> local loopback) — Return to sender"
+msgstr ""
+
+msgid "Standard Block (HTTP 403 Forbidden)"
+msgstr ""
+
+msgid "Action applied to perimeter blocks and decoy traps. Private networks automatically receive HTTP 403."
+msgstr ""
+
+msgid "Active login URL:"
+msgstr ""
+
+msgid "One IPv4, IPv6, or CIDR block per line. Listed IPs bypass blocks, traps, and GeoIP. Your current IP:"
+msgstr ""
+
+msgid "Comma-separated ISO 3166-1 alpha-2 codes. Detected current location:"
+msgstr ""
+
+msgid "Recipient email for instant alerts (weekly digests are also sent to all Administrator users)."
+msgstr ""
+
+msgid "Zero compromise perimeter defense, behavioral UEBA analytics, and active counter-reconnaissance."
+msgstr ""
+
+msgid "Restricted area."
+msgstr ""
+
+msgid "Rules of Engagement (v%s)"
+msgstr ""
+
+msgid "JSON configuration imported and applied successfully."
+msgstr ""
+
+msgid "Invalid or corrupted JSON file. Import aborted."
+msgstr ""
+
+msgid "Test executive security digest sent to configured administrators."
+msgstr ""
+
+msgid "Unable to send test digest. Verify the alert email address or server mail configuration."
+msgstr ""
+
+msgid "Tactical Note (Permalinks):"
+msgstr ""
+
+msgid "Permalinks are currently set to Plain. To use a custom login slug or path camouflage, enable pretty permalinks in"
+msgstr ""
+
+msgid "Settings → Permalinks"
+msgstr ""
+
+msgid "Apply Rules of Engagement"
+msgstr ""
+
+msgid "Configure Two-Factor Authentication (including mobile deep-link) in your"
+msgstr ""
+
+msgid "User Profile"
+msgstr ""
+
+msgid "Export & Import Rules of Engagement (JSON)"
+msgstr ""
+
+msgid "Transfer this security profile across other WordPress installations protected by FrankWall."
+msgstr ""
+
+msgid "Export Rules (.json)"
+msgstr ""
+
+msgid "Import JSON"
+msgstr ""
+
+msgid "Investigations & Suspects — Behavioral Perceptron"
+msgstr ""
+
+msgid "Perceptron weights updated via supervised feedback (Intrusion confirmed + IP banned for 24h). Event cleared from queue."
+msgstr ""
+
+msgid "Perceptron weights updated via supervised feedback (Legitimate behavior learned). Event cleared from queue."
+msgstr ""
+
+msgid "Pending suspect review queue cleared."
+msgstr ""
+
+msgid "User behavioral model reset to initial prior weights."
+msgstr ""
+
+msgid "Pending Suspects & Behavioral Anomalies"
+msgstr ""
+
+msgid "Clear Queue"
+msgstr ""
+
+msgid "No suspects awaiting review."
+msgstr ""
+
+msgid "All recent logins and sessions match learned behavioral baselines."
+msgstr ""
+
+msgid "Time / User"
+msgstr ""
+
+msgid "Risk Index"
+msgstr ""
+
+msgid "Origin / ISP / Timezone"
+msgstr ""
+
+msgid "Perceptron Risk Factors"
+msgstr ""
+
+msgid "Supervised Training"
+msgstr ""
+
+msgid "BLOCKED"
+msgstr ""
+
+msgid "FLAGGED"
+msgstr ""
+
+msgid "Screen:"
+msgstr ""
+
+msgid "Confirm Legitimate"
+msgstr ""
+
+msgid "Intruder + Ban IP"
+msgstr ""
+
+msgid "Per-User Behavioral Dossier (Perceptron Baseline)"
+msgstr ""
+
+msgid "User"
+msgstr ""
+
+msgid "Learned Samples"
+msgstr ""
+
+msgid "Usual ISPs (ASN)"
+msgstr ""
+
+msgid "Typical Browser / OS"
+msgstr ""
+
+msgid "Known Resolutions"
+msgstr ""
+
+msgid "Avg Form Time"
+msgstr ""
+
+msgid "Action"
+msgstr ""
+
+msgid "Learning"
+msgstr ""
+
+msgid "Reset Baseline"
+msgstr ""
+
+msgid "No attacks recorded"
+msgstr ""
+
+msgid "Last engagement: %s ago."
+msgstr ""
+
+msgid "Perimeter quiet. No intruders logged since last reset."
+msgstr ""
+
+msgid "Redirect 302 -> Loopback"
+msgstr ""
+
+msgid "Counters, Plotly series, and geographic log cleared."
+msgstr ""
+
+msgid "Targets neutralized so far:"
+msgstr ""
+
+msgid "Perimeter response:"
+msgstr ""
+
+msgid "Auto-refresh (10s)"
+msgstr ""
+
+msgid "Download Digest (.csv)"
+msgstr ""
+
+msgid "Reset Data"
+msgstr ""
+
+msgid "Active Drill-Down Filter:"
+msgstr ""
+
+msgid "Show All Categories (Reset Filter)"
+msgstr ""
+
+msgid "WGS84 Geographic Radar — Active Allies & Color-Coded Threat Vectors"
+msgstr ""
+
+msgid "External GeoIP & OpenStreetMap Tiles Disabled (Privacy Default):"
+msgstr ""
+
+msgid "To load interactive OpenStreetMap tiles and resolve public IP coordinates via ipwho.is, enable the explicit opt-in under"
+msgstr ""
+
+msgid "Rules of Engagement → 4. GeoIP, Alerts & Backup"
+msgstr ""
+
+msgid "Active ally"
+msgstr ""
+
+msgid "Active quarantine"
+msgstr ""
+
+msgid "Filter by vector:"
+msgstr ""
+
+msgid "Blocked Attacks Timeline (Last 14 Days) — Click a series to filter"
+msgstr ""
+
+msgid "Blocked Requests"
+msgstr ""
+
+msgid "Category Distribution — Click slice to filter"
+msgstr ""
+
+msgid "Core & Content File Integrity Monitor (FIM)"
+msgstr ""
+
+msgid "Core & content integrity scan completed."
+msgstr ""
+
+msgid "Local wp-content baseline snapshot updated (%d PHP files indexed)."
+msgstr ""
+
+msgid "Cryptographic Core, Plugin/Theme Baseline & Web Shell Scanner"
+msgstr ""
+
+msgid "Compares core files against official WordPress.org MD5 checksums, checks wp-content against your local baseline snapshot, and scans uploads/modified files for web shell primitives."
+msgstr ""
+
+msgid "Local wp-content baseline: %1$d PHP files indexed (%2$s ago). Re-take snapshot after legitimate plugin/theme updates."
+msgstr ""
+
+msgid "Local wp-content baseline: Not initialized yet. Click \"Snapshot wp-content\" to monitor plugins and themes."
+msgstr ""
+
+msgid "Snapshot wp-content"
+msgstr ""
+
+msgid "Run Full Integrity Scan"
+msgstr ""
+
+msgid "Last check (WP %1$s): %2$s ago"
+msgstr ""
+
+msgid "INTEGRITY VERIFIED (0 anomalies detected)"
+msgstr ""
+
+msgid "Verification error."
+msgstr ""
+
+msgid "ANOMALY DETECTED"
+msgstr ""
+
+msgid "Critical: Heuristic Web Shell or Rogue PHP in Uploads:"
+msgstr ""
+
+msgid "Modified core files:"
+msgstr ""
+
+msgid "Unauthorized PHP files detected in wp-admin / wp-includes:"
+msgstr ""
+
+msgid "wp-content Drift vs Local Baseline Snapshot:"
+msgstr ""
+
+msgid "No scan performed yet. Click the button above to start the first integrity check."
+msgstr ""
+
+msgid "Server PHP Execution Hardening Diagnostics (php.ini)"
+msgstr ""
+
+msgid "Hardened:"
+msgstr ""
+
+msgid "All high-risk OS command execution primitives (exec, shell_exec, system, passthru, proc_open, popen) are disabled in disable_functions."
+msgstr ""
+
+msgid "Active OS execution functions in php.ini:"
+msgstr ""
+
+msgid "Consider disabling unused shell primitives in your hosting PHP configuration for defense-in-depth."
+msgstr ""
+
+msgid "IP address quarantined for 24 hours."
+msgstr ""
+
+msgid "%d IP addresses quarantined for 24 hours."
+msgstr ""
+
+msgid "Searchable Engagement Log (Last 250 Events)"
+msgstr ""
+
+msgid "Download 7-Day Digest (.csv)"
+msgstr ""
+
+msgid "Search IP, city, country, or detail"
+msgstr ""
+
+msgid "Defensive Posture & Vector Coverage"
+msgstr ""
+
+msgid "Active defense layers: %1$d of %2$d threat vectors covered."
+msgstr ""
+
+msgid "Configure Rules of Engagement"
+msgstr ""
+
+msgid "Threat"
+msgstr ""
+
+msgid "Attack Vector"
+msgstr ""
+
+msgid "FrankWall Countermeasure"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Blocked"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Passive"
+msgstr ""
+
+msgid "Operational Guide & Security Consulting"
+msgstr ""
+
+msgid "1. Perimeter Shield & Active Decoys"
+msgstr ""
+
+msgid "FrankWall inspects incoming traffic before WordPress themes or plugins load. Known vulnerability scanners, SQL injection probes, anomalous HTTP verbs (TRACE/DEBUG), and XML-RPC amplification calls are neutralized immediately."
+msgstr ""
+
+msgid "Recommended setup:"
+msgstr ""
+
+msgid "Keep Canary Honey-Paths and Spider Trap enabled to automatically quarantine automated bots that ignore robots.txt or probe for /.env and backup archives."
+msgstr ""
+
+msgid "2. Two-Factor Authentication (TOTP RFC 6238)"
+msgstr ""
+
+msgid "Protects user accounts against credential stuffing and password leaks without relying on external SMS gateways or cloud APIs."
+msgstr ""
+
+msgid "How to activate:"
+msgstr ""
+
+msgid "Go to Users → Profile, scan the QR code (or tap the mobile deep-link) with Google Authenticator, FreeOTP, or Bitwarden, and confirm with a 6-digit code."
+msgstr ""
+
+msgid "3. Behavioral Perceptron (UEBA) & Session Binding"
+msgstr ""
+
+msgid "Each user account builds a local, lightweight 15-feature behavioral model (travel speed, Haversine distance, ASN/ISP, timezone, screen size, form timing, and mid-session fingerprint binding) to detect stolen passwords or hijacked session cookies."
+msgstr ""
+
+msgid "Supervised review:"
+msgstr ""
+
+msgid "Use Investigations & Suspects to confirm legitimate travel/devices or ban confirmed intruders with one click."
+msgstr ""
+
+msgid "4. File Integrity Monitor (FIM) & Web Shell Scanner"
+msgstr ""
+
+msgid "Verifies WordPress core files against official WordPress.org MD5 checksums, detects rogue PHP scripts inside /uploads/, and monitors changes in wp-content/plugins and themes against your local baseline snapshot."
+msgstr ""
+
+msgid "Best practice:"
+msgstr ""
+
+msgid "Click \"Snapshot wp-content\" after every legitimate plugin or theme update to keep your local baseline current."
+msgstr ""
+
+msgid "Need Enterprise Hardening, Security Audits, or Custom Software Architecture?"
+msgstr ""
+
+msgid "FrankWall is engineered by POYA.IT — better place for your data. We help businesses, institutions, Developers and Web Agencies secure critical (not-only) WordPress infrastructures, perform forensic incident response, implement GDPR / NIS2 technical compliance, and build custom on-premise AI & .NET/Python/PHP solutions."
+msgstr ""
+
+msgid "Custom firewall rules • Penetration testing & code audit • Edge AI & sovereign cloud integration"
+msgstr ""
+
+msgid "Request a Consultation at POYA.IT"
+msgstr ""
+
+msgid "WGS84 Radar Map Disabled (Opt-In Required):"
+msgstr ""
+
+msgid "OpenStreetMap tiles and external IP geolocation are disabled by default."
+msgstr ""
+
+msgid "Enable in Rules of Engagement"
+msgstr ""
+
+msgid "Quarantined target"
+msgstr ""
+
+msgid "Neutralized target (history)"
+msgstr ""
+
+msgid "Online ally"
+msgstr ""
+
+msgid "Area"
+msgstr ""
+
+msgid "Blocked target"
+msgstr ""
+
+msgid "Detail"
+msgstr ""
+
+msgid "FrankWall — Active Sessions, Lockouts & WGS84 Radar"
+msgstr ""
+
+msgid "Active allies (last 15 min)"
+msgstr ""
+
+msgid "No active users detected."
+msgstr ""
+
+msgid "Role"
+msgstr ""
+
+msgid "IP / WGS84 Location"
+msgstr ""
+
+msgid "Last seen"
+msgstr ""
+
+msgid "Quarantined targets"
+msgstr ""
+
+msgid "No active lockouts."
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Identifier"
+msgstr ""
+
+msgid "Origin"
+msgstr ""
+
+msgid "Expires"
+msgstr ""
+
+msgid "In %s"
+msgstr ""
+
+msgid "Release"
+msgstr ""
+
+msgid "Insufficient permissions."
+msgstr ""

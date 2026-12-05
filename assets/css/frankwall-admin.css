@@ -1,0 +1,53 @@
+.frankwall-charts-grid {
+	display: grid;
+	grid-template-columns: 7fr 3fr;
+	gap: 16px;
+	margin-bottom: 20px;
+}
+@media (max-width: 1100px) {
+	.frankwall-charts-grid {
+		grid-template-columns: 1fr;
+	}
+}
+.frankwall-legend-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 3px 8px;
+	border: 1px solid #c3c4c7;
+	background: #fff;
+	font-size: 11px;
+	cursor: pointer;
+	border-radius: 2px;
+	transition: all 0.15s ease;
+}
+.frankwall-legend-chip:hover {
+	border-color: #1d2327;
+}
+.frankwall-legend-chip.is-active {
+	background: #1d2327;
+	color: #fff;
+	border-color: #1d2327;
+	font-weight: 600;
+}
+.frankwall-help-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 16px;
+	margin-bottom: 24px;
+}
+@media (max-width: 960px) {
+	.frankwall-help-grid {
+		grid-template-columns: 1fr;
+	}
+}
+.frankwall-help-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	padding: 18px 20px;
+}
+.frankwall-help-card h3 {
+	margin-top: 0;
+	border-bottom: 1px solid #f0f0f1;
+	padding-bottom: 8px;
+}

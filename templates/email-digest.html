@@ -1,0 +1,235 @@
+<!--
+FrankWall Weekly Executive Security Report Template
+Available placeholders:
+  {{report_title}}, {{site_name}}, {{site_url}}, {{period_label}}, {{period_range}},
+  {{kpi_threats_label}}, {{total_7d}},
+  {{kpi_ips_label}}, {{unique_ips_7d}},
+  {{kpi_vector_label}}, {{top_vector_name}},
+  {{kpi_fim_label}}, {{fim_status_badge}}, {{fim_status_bg}}, {{fim_status_color}},
+  {{chart_7d_title}}, {{chart_7d_block}},
+  {{chart_cat_title}}, {{chart_cat_block}},
+  {{top_ips_title}}, {{col_ip}}, {{col_origin}}, {{col_events}}, {{col_share}}, {{top_ips_rows}},
+  {{hourly_chart_title}}, {{peak_time_window}}, {{hourly_chart_block}},
+  {{top_paths_title}}, {{col_uri}}, {{top_paths_rows}},
+  {{fim_footer_label}}, {{fim_footer_detail}},
+  {{cta_label}}, {{dashboard_url}}, {{footer_brand}}
+-->
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{{report_title}} — {{site_name}}</title>
+</head>
+<body style="margin:0; padding:0; background-color:#F7F5F0; font-family:'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#000000; -webkit-font-smoothing:antialiased;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#F7F5F0; padding:24px 12px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="680" cellspacing="0" cellpadding="0" border="0" style="max-width:680px; width:100%; background-color:#FFFFFF; border:1px solid #D5DDD9; border-radius:4px; overflow:hidden;">
+
+          <!-- Executive Header -->
+          <tr>
+            <td style="background-color:#1C352D; padding:24px 28px; border-bottom:4px solid #C84B31;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td valign="top" style="color:#FFFFFF;">
+                    <div style="font-size:11px; font-weight:700; letter-spacing:1.4px; text-transform:uppercase; color:#7FA2B2; margin-bottom:6px;">
+                      FRANKWALL // SECURITY BRIEF
+                    </div>
+                    <div style="font-size:21px; font-weight:700; line-height:1.25; color:#FFFFFF; margin-bottom:4px;">
+                      {{report_title}}
+                    </div>
+                    <div style="font-size:13px; color:#E2E8E5;">
+                      <strong>{{site_name}}</strong> &mdash; <a href="{{site_url}}" style="color:#7FA2B2; text-decoration:none;">{{site_url}}</a>
+                    </div>
+                  </td>
+                  <td valign="top" align="right" style="color:#FFFFFF; white-space:nowrap;">
+                    <div style="display:inline-block; background-color:#26463C; border:1px solid #7FA2B2; padding:8px 12px; border-radius:3px; text-align:right;">
+                      <div style="font-size:10px; text-transform:uppercase; letter-spacing:0.8px; color:#7FA2B2; margin-bottom:2px;">
+                        {{period_label}}
+                      </div>
+                      <div style="font-size:12px; font-weight:700; color:#FFFFFF;">
+                        {{period_range}}
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- 4 Executive KPI Cards -->
+          <tr>
+            <td style="padding:22px 24px 10px;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td width="25%" valign="top" style="padding:0 5px 10px 0;">
+                    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#F7F5F0; border:1px solid #DCE2DF; border-top:3px solid #C84B31; border-radius:3px;">
+                      <tr>
+                        <td style="padding:12px 10px;">
+                          <div style="font-size:10px; font-weight:700; text-transform:uppercase; color:#4A5853; letter-spacing:0.4px; margin-bottom:6px;">
+                            {{kpi_threats_label}}
+                          </div>
+                          <div style="font-size:24px; font-weight:800; color:#1C352D; line-height:1.1;">
+                            {{total_7d}}
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td width="25%" valign="top" style="padding:0 5px 10px 5px;">
+                    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#F7F5F0; border:1px solid #DCE2DF; border-top:3px solid #1C352D; border-radius:3px;">
+                      <tr>
+                        <td style="padding:12px 10px;">
+                          <div style="font-size:10px; font-weight:700; text-transform:uppercase; color:#4A5853; letter-spacing:0.4px; margin-bottom:6px;">
+                            {{kpi_ips_label}}
+                          </div>
+                          <div style="font-size:24px; font-weight:800; color:#1C352D; line-height:1.1;">
+                            {{unique_ips_7d}}
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td width="25%" valign="top" style="padding:0 5px 10px 5px;">
+                    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#F7F5F0; border:1px solid #DCE2DF; border-top:3px solid #7FA2B2; border-radius:3px;">
+                      <tr>
+                        <td style="padding:12px 10px;">
+                          <div style="font-size:10px; font-weight:700; text-transform:uppercase; color:#4A5853; letter-spacing:0.4px; margin-bottom:6px;">
+                            {{kpi_vector_label}}
+                          </div>
+                          <div style="font-size:13px; font-weight:700; color:#1C352D; line-height:1.3;">
+                            {{top_vector_name}}
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td width="25%" valign="top" style="padding:0 0 10px 5px;">
+                    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#F7F5F0; border:1px solid #DCE2DF; border-top:3px solid #1C352D; border-radius:3px;">
+                      <tr>
+                        <td style="padding:12px 10px;">
+                          <div style="font-size:10px; font-weight:700; text-transform:uppercase; color:#4A5853; letter-spacing:0.4px; margin-bottom:6px;">
+                            {{kpi_fim_label}}
+                          </div>
+                          <div style="margin-top:2px;">
+                            <span style="display:inline-block; background-color:{{fim_status_bg}}; color:{{fim_status_color}}; font-size:11px; font-weight:700; padding:4px 8px; border-radius:2px;">
+                              {{fim_status_badge}}
+                            </span>
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Chart 1: 7-Day Trend -->
+          <tr>
+            <td style="padding:6px 24px 16px;">
+              <div style="font-size:14px; font-weight:700; color:#1C352D; border-bottom:2px solid #1C352D; padding-bottom:6px; margin-bottom:12px;">
+                1. {{chart_7d_title}}
+              </div>
+              {{chart_7d_block}}
+            </td>
+          </tr>
+
+          <!-- Chart 2: Attack Vector Distribution -->
+          <tr>
+            <td style="padding:6px 24px 16px;">
+              <div style="font-size:14px; font-weight:700; color:#1C352D; border-bottom:2px solid #1C352D; padding-bottom:6px; margin-bottom:12px;">
+                2. {{chart_cat_title}}
+              </div>
+              {{chart_cat_block}}
+            </td>
+          </tr>
+
+          <!-- Top Source IPs Table -->
+          <tr>
+            <td style="padding:6px 24px 16px;">
+              <div style="font-size:14px; font-weight:700; color:#1C352D; border-bottom:2px solid #1C352D; padding-bottom:6px; margin-bottom:10px;">
+                3. {{top_ips_title}}
+              </div>
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse; font-size:12px;">
+                <thead>
+                  <tr style="background-color:#1C352D; color:#FFFFFF;">
+                    <th align="left" style="padding:8px 10px; font-weight:600;">{{col_ip}}</th>
+                    <th align="left" style="padding:8px 10px; font-weight:600;">{{col_origin}}</th>
+                    <th align="right" style="padding:8px 10px; font-weight:600;">{{col_events}}</th>
+                    <th align="right" style="padding:8px 10px; font-weight:600;">{{col_share}}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {{top_ips_rows}}
+                </tbody>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Chart 3: 24h Circular Time Distribution -->
+          <tr>
+            <td style="padding:6px 24px 16px;">
+              <div style="font-size:14px; font-weight:700; color:#1C352D; border-bottom:2px solid #1C352D; padding-bottom:6px; margin-bottom:8px;">
+                4. {{hourly_chart_title}}
+              </div>
+              <div style="font-size:12px; color:#4A5853; margin-bottom:10px;">
+                <strong>{{peak_time_window}}</strong>
+              </div>
+              {{hourly_chart_block}}
+            </td>
+          </tr>
+
+          <!-- Top 5 Targeted Endpoints -->
+          <tr>
+            <td style="padding:6px 24px 18px;">
+              <div style="font-size:14px; font-weight:700; color:#1C352D; border-bottom:2px solid #1C352D; padding-bottom:6px; margin-bottom:10px;">
+                5. {{top_paths_title}}
+              </div>
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse; font-size:12px;">
+                <thead>
+                  <tr style="background-color:#1C352D; color:#FFFFFF;">
+                    <th align="left" style="padding:8px 10px; font-weight:600;">{{col_uri}}</th>
+                    <th align="right" style="padding:8px 10px; font-weight:600;">{{col_events}}</th>
+                    <th align="right" style="padding:8px 10px; font-weight:600;">{{col_share}}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {{top_paths_rows}}
+                </tbody>
+              </table>
+            </td>
+          </tr>
+
+          <!-- FIM & Console CTA -->
+          <tr>
+            <td style="padding:4px 24px 24px;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color:#F7F5F0; border-left:4px solid #7FA2B2; padding:14px 16px;">
+                <tr>
+                  <td valign="middle" style="font-size:12px; color:#1C352D;">
+                    <strong>{{fim_footer_label}}</strong> {{fim_footer_detail}}
+                  </td>
+                  <td valign="middle" align="right" style="white-space:nowrap; padding-left:12px;">
+                    <a href="{{dashboard_url}}" style="display:inline-block; background-color:#C84B31; color:#FFFFFF; font-size:12px; font-weight:700; text-decoration:none; padding:9px 14px; border-radius:3px;">
+                      {{cta_label}}
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background-color:#1C352D; color:#D5DDD9; padding:14px 24px; font-size:11px; text-align:center;">
+              {{footer_brand}}
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
